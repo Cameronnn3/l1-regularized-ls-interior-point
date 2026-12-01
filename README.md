@@ -1,4 +1,5 @@
 # Interior-Point Method for Large-Scale L1-Regularized Least Squares
+(Generative AI use disclosure: I wrote the algorithm and report by hand. AI was used for clarification, debugging, the wrapper functions, and generating this repo based on my local files.)
 
 Final project for *Numerical Optimization* (MATH/EENG 521, Colorado School of Mines, 2026). I implemented the truncated Newton interior-point method of Kim, Koh, Lustig, Boyd and Gorinevsky (2007) from scratch, reproduced the paper's main results, and designed extra experiments to test where it works and where it breaks.
 
